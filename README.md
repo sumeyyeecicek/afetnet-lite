@@ -14,6 +14,10 @@ Afet anında iletişim hatları çöktüğünde yolların kapanması, enkaz ihba
 - **İnternetsiz Yerel Ağ (LAN) Desteği:** Masaüstü komuta uygulaması aynı yerel Wi-Fi veya mobil hotspot ağı üzerinde yerel bir web sunucusu başlatır. Saha ekipleri QR kod ve yetkili PIN kodu (`2525`) ile görev ve cadde bazlı rota özetlerini telefonlarından takip edip durum/destek bildirimi yapabilir; gönüllüler ise PIN gerekmeden enkaz ve kapalı yol ihbarı gönderebilir.
 - **Oturum ve Raporlama:** Aktif saha durumu metin raporu olarak dışa aktarılabilir ve elektrik kesintisi gibi durumlara karşı oturum dosyası (`.json`) olarak kaydedilip geri yüklenebilir.
 
+## Uygulama Görünümü
+
+![AFETNET-Lite Saha Haritası](docs/screenshot_map.jpg)
+
 ## Kurulum ve Çalıştırma
 
 ```powershell
