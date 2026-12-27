@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Erzurum Bölge Eğitim Ve Araştır...",
+    "lon": 41.236489,
+    "lat": 39.887889,
+    "kind": "hastane"
+  },
+  {
+    "name": "Müftü Solakzade",
+    "lon": 41.245594,
+    "lat": 39.872989,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Hüseyin Avni Ulaş",
+    "lon": 41.235895,
+    "lat": 39.880663,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Çat Yolu Caddesi",
+    "lon": 41.23102,
+    "lat": 39.881253,
+    "kind": "cadde"
+  },
+  {
+    "name": "Yavuz Sultan Selim Bulvarı",
+    "lon": 41.239688,
+    "lat": 39.879154,
+    "kind": "cadde"
+  },
+  {
+    "name": "Alpaslan Türkeş Bulvarı",
+    "lon": 41.243449,
+    "lat": 39.881393,
+    "kind": "cadde"
+  },
+  {
+    "name": "4. Cadde",
+    "lon": 41.242778,
+    "lat": 39.87571,
+    "kind": "cadde"
+  },
+  {
+    "name": "Şair Nefi Caddesi",
+    "lon": 41.248012,
+    "lat": 39.889872,
+    "kind": "cadde"
+  },
+  {
+    "name": "Mimar Sinan Caddesi",
+    "lon": 41.246949,
+    "lat": 39.878721,
+    "kind": "cadde"
+  },
+  {
+    "name": "Hüseyin Avni Ulaş Caddesi",
+    "lon": 41.24726,
+    "lat": 39.885998,
+    "kind": "cadde"
+  }
+]

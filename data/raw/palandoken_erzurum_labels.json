@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Yunusemre",
+    "lon": 41.274433,
+    "lat": 39.895316,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Adnan Menderes",
+    "lon": 41.263747,
+    "lat": 39.889291,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Abdurrahman Gazi",
+    "lon": 41.286964,
+    "lat": 39.893868,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Palandöken Belediyesi",
+    "lon": 41.268121,
+    "lat": 39.893746,
+    "kind": "nokta"
+  },
+  {
+    "name": "Atatürk Bulvarı",
+    "lon": 41.262364,
+    "lat": 39.881234,
+    "kind": "cadde"
+  },
+  {
+    "name": "Org Eşref Bitlis Bulvarı",
+    "lon": 41.271646,
+    "lat": 39.888755,
+    "kind": "cadde"
+  },
+  {
+    "name": "Mehmet Akif Ersoy Caddesi",
+    "lon": 41.259173,
+    "lat": 39.884526,
+    "kind": "cadde"
+  },
+  {
+    "name": "Şair Nefi Caddesi",
+    "lon": 41.256134,
+    "lat": 39.878606,
+    "kind": "cadde"
+  },
+  {
+    "name": "Ebu İshak Caddesi",
+    "lon": 41.259544,
+    "lat": 39.887415,
+    "kind": "cadde"
+  },
+  {
+    "name": "12 Mart Caddesi",
+    "lon": 41.257264,
+    "lat": 39.882127,
+    "kind": "cadde"
+  }
+]

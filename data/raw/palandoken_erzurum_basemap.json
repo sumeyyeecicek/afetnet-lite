@@ -1,0 +1,19 @@
+{
+  "region": "palandoken_erzurum",
+  "provider": "Esri.WorldStreetMap",
+  "crs": "EPSG:4326",
+  "extent": [
+    41.2426758,
+    41.2976074,
+    39.8675876,
+    39.9013086
+  ],
+  "extent_3857": [
+    4591113.667,
+    4597228.629,
+    4846719.09,
+    4851611.059
+  ],
+  "width": 1280,
+  "height": 1024
+}

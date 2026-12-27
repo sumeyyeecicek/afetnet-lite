@@ -1,0 +1,601 @@
+mahalle_id,mahalle_adi,bolge,nufus,hasar_ihbari,erisilebilirlik,yasli_cocuk_orani,ort_bina_yasi,oncelik_sinifi
+1,Lalapaşa Mah.,yakutiye_erzurum,3741,4,7.26,0.262,45.4,Orta
+2,Muratpaşa Mah.,yakutiye_erzurum,4934,12,5.95,0.147,25.1,Orta
+3,Kazım Karabekir Mah.,yakutiye_erzurum,2678,7,5.94,0.176,27.3,Düşük
+4,Rabia Ana Mah.,yakutiye_erzurum,4937,8,3.2,0.283,37.0,Yüksek
+5,Kurtuluş Mah.,yakutiye_erzurum,4563,10,5.26,0.404,27.9,Orta
+6,Mahallebaşı Mah.,yakutiye_erzurum,5467,4,1.23,0.178,44.3,Yüksek
+7,Gez Mah.,yakutiye_erzurum,4544,8,2.49,0.143,28.4,Yüksek
+8,Ömer Nasuhi Bilmen Mah.,yakutiye_erzurum,2851,12,4.26,0.178,34.2,Yüksek
+9,Şükrüpaşa Mah.,yakutiye_erzurum,4264,8,4.92,0.132,39.2,Orta
+10,Üniversite Mah.,yakutiye_erzurum,5183,7,2.95,0.245,11.5,Orta
+11,Kongre Mah.,yakutiye_erzurum,2438,2,3.88,0.183,20.7,Düşük
+12,Yoncalık Mah.,yakutiye_erzurum,5270,15,8.47,0.167,16.1,Orta
+13,Çırçır Mah.,yakutiye_erzurum,1167,4,7.03,0.441,6.3,Düşük
+14,Gölbaşı Mah.,yakutiye_erzurum,2697,5,7.55,0.346,27.7,Düşük
+15,Tebrizkapı Mah.,yakutiye_erzurum,3488,16,2.37,0.08,44.9,Kritik
+16,Erzincankapı Mah.,yakutiye_erzurum,3858,8,3.59,0.403,36.2,Yüksek
+17,Karskapı Mah.,yakutiye_erzurum,3127,11,5.6,0.178,36.4,Orta
+18,Aşağı Mumcu Mah.,yakutiye_erzurum,5693,22,4.22,0.312,42.4,Kritik
+19,Yukarı Mumcu Mah.,yakutiye_erzurum,3063,11,5.31,0.325,18.2,Yüksek
+20,Veyisefendi Mah.,yakutiye_erzurum,4628,3,3.99,0.181,32.0,Düşük
+21,Lalapaşa-2 Mah.,yakutiye_erzurum,3651,10,5.31,0.171,30.3,Orta
+22,Muratpaşa-2 Mah.,yakutiye_erzurum,3757,19,3.6,0.079,60.0,Kritik
+23,Kazım Karabekir-2 Mah.,yakutiye_erzurum,4929,8,1.73,0.45,60.0,Kritik
+24,Rabia Ana-2 Mah.,yakutiye_erzurum,3795,22,4.54,0.368,16.1,Kritik
+25,Kurtuluş-2 Mah.,yakutiye_erzurum,3636,6,7.43,0.26,24.6,Orta
+26,Mahallebaşı-2 Mah.,yakutiye_erzurum,6500,22,5.99,0.152,49.5,Kritik
+27,Gez-2 Mah.,yakutiye_erzurum,800,16,2.55,0.191,32.7,Kritik
+28,Ömer Nasuhi Bilmen-2 Mah.,yakutiye_erzurum,5433,1,5.51,0.437,56.5,Orta
+29,Şükrüpaşa-2 Mah.,yakutiye_erzurum,2823,8,4.33,0.276,39.7,Yüksek
+30,Üniversite-2 Mah.,yakutiye_erzurum,4500,7,3.5,0.304,34.9,Yüksek
+31,Kongre-2 Mah.,yakutiye_erzurum,5939,14,4.95,0.081,24.9,Yüksek
+32,Yoncalık-2 Mah.,yakutiye_erzurum,1535,5,3.6,0.45,34.9,Orta
+33,Çırçır-2 Mah.,yakutiye_erzurum,800,6,1.46,0.352,44.6,Kritik
+34,Gölbaşı-2 Mah.,yakutiye_erzurum,3639,10,4.76,0.176,32.4,Orta
+35,Tebrizkapı-2 Mah.,yakutiye_erzurum,2107,10,5.13,0.336,60.0,Yüksek
+36,Erzincankapı-2 Mah.,yakutiye_erzurum,5626,6,8.11,0.156,39.7,Orta
+37,Karskapı-2 Mah.,yakutiye_erzurum,1251,6,6.71,0.247,24.8,Düşük
+38,Aşağı Mumcu-2 Mah.,yakutiye_erzurum,4489,6,4.49,0.402,14.7,Orta
+39,Yukarı Mumcu-2 Mah.,yakutiye_erzurum,4386,7,7.61,0.45,32.7,Orta
+40,Veyisefendi-2 Mah.,yakutiye_erzurum,2085,6,3.06,0.131,39.1,Orta
+41,Lalapaşa-3 Mah.,yakutiye_erzurum,3109,2,3.71,0.227,31.5,Düşük
+42,Muratpaşa-3 Mah.,yakutiye_erzurum,5214,7,7.55,0.188,38.5,Orta
+43,Kazım Karabekir-3 Mah.,yakutiye_erzurum,3400,10,3.15,0.263,13.3,Düşük
+44,Rabia Ana-3 Mah.,yakutiye_erzurum,2634,7,7.64,0.164,36.4,Orta
+45,Kurtuluş-3 Mah.,yakutiye_erzurum,4842,3,10.0,0.266,33.3,Düşük
+46,Mahallebaşı-3 Mah.,yakutiye_erzurum,3923,4,6.51,0.297,39.9,Orta
+47,Gez-3 Mah.,yakutiye_erzurum,800,7,1.66,0.45,5.0,Yüksek
+48,Ömer Nasuhi Bilmen-3 Mah.,yakutiye_erzurum,3930,6,1.51,0.218,38.5,Yüksek
+49,Şükrüpaşa-3 Mah.,yakutiye_erzurum,4601,22,3.06,0.299,52.9,Kritik
+50,Üniversite-3 Mah.,yakutiye_erzurum,5568,7,4.07,0.256,48.9,Yüksek
+51,Kongre-3 Mah.,yakutiye_erzurum,854,5,4.69,0.206,43.2,Orta
+52,Yoncalık-3 Mah.,yakutiye_erzurum,4106,11,4.9,0.283,22.4,Yüksek
+53,Çırçır-3 Mah.,yakutiye_erzurum,3374,5,6.8,0.197,15.2,Düşük
+54,Gölbaşı-3 Mah.,yakutiye_erzurum,1995,10,8.17,0.363,19.0,Düşük
+55,Tebrizkapı-3 Mah.,yakutiye_erzurum,4335,22,3.17,0.374,57.7,Kritik
+56,Erzincankapı-3 Mah.,yakutiye_erzurum,2685,6,5.66,0.095,25.8,Düşük
+57,Karskapı-3 Mah.,yakutiye_erzurum,4406,12,6.34,0.217,23.5,Orta
+58,Aşağı Mumcu-3 Mah.,yakutiye_erzurum,3650,5,4.09,0.294,27.1,Düşük
+59,Yukarı Mumcu-3 Mah.,yakutiye_erzurum,1791,1,10.0,0.22,31.5,Düşük
+60,Veyisefendi-3 Mah.,yakutiye_erzurum,4060,2,9.82,0.276,11.5,Düşük
+61,Lalapaşa-4 Mah.,yakutiye_erzurum,5979,8,2.56,0.387,49.8,Kritik
+62,Muratpaşa-4 Mah.,yakutiye_erzurum,3274,4,4.91,0.071,5.0,Düşük
+63,Kazım Karabekir-4 Mah.,yakutiye_erzurum,2264,3,5.9,0.45,44.6,Orta
+64,Rabia Ana-4 Mah.,yakutiye_erzurum,2544,6,6.92,0.45,30.8,Orta
+65,Kurtuluş-4 Mah.,yakutiye_erzurum,2101,5,2.88,0.109,20.6,Orta
+66,Mahallebaşı-4 Mah.,yakutiye_erzurum,1884,4,4.59,0.272,33.8,Düşük
+67,Gez-4 Mah.,yakutiye_erzurum,1032,14,2.75,0.438,22.0,Kritik
+68,Ömer Nasuhi Bilmen-4 Mah.,yakutiye_erzurum,4412,3,6.13,0.266,36.1,Orta
+69,Şükrüpaşa-4 Mah.,yakutiye_erzurum,951,1,7.83,0.135,57.4,Düşük
+70,Üniversite-4 Mah.,yakutiye_erzurum,2004,9,2.77,0.315,39.8,Kritik
+71,Kongre-4 Mah.,yakutiye_erzurum,4373,13,1.0,0.358,56.5,Kritik
+72,Yoncalık-4 Mah.,yakutiye_erzurum,5258,9,2.59,0.403,33.0,Kritik
+73,Çırçır-4 Mah.,yakutiye_erzurum,3316,10,4.63,0.169,40.6,Orta
+74,Gölbaşı-4 Mah.,yakutiye_erzurum,3122,16,7.46,0.334,38.9,Kritik
+75,Tebrizkapı-4 Mah.,yakutiye_erzurum,3108,3,5.6,0.209,25.8,Düşük
+76,Erzincankapı-4 Mah.,yakutiye_erzurum,3653,11,3.99,0.388,6.5,Yüksek
+77,Karskapı-4 Mah.,yakutiye_erzurum,3344,8,1.0,0.386,24.2,Kritik
+78,Aşağı Mumcu-4 Mah.,yakutiye_erzurum,5369,22,9.48,0.256,38.8,Kritik
+79,Yukarı Mumcu-4 Mah.,yakutiye_erzurum,2274,16,3.97,0.331,38.4,Kritik
+80,Veyisefendi-4 Mah.,yakutiye_erzurum,4266,4,4.97,0.207,28.7,Düşük
+81,Lalapaşa-5 Mah.,yakutiye_erzurum,3704,4,5.24,0.07,32.7,Düşük
+82,Muratpaşa-5 Mah.,yakutiye_erzurum,4674,3,2.59,0.312,11.8,Yüksek
+83,Kazım Karabekir-5 Mah.,yakutiye_erzurum,2707,9,7.51,0.151,39.1,Orta
+84,Rabia Ana-5 Mah.,yakutiye_erzurum,5603,5,4.58,0.165,39.2,Orta
+85,Kurtuluş-5 Mah.,yakutiye_erzurum,4731,18,2.89,0.45,22.7,Kritik
+86,Mahallebaşı-5 Mah.,yakutiye_erzurum,3059,22,6.05,0.22,49.1,Kritik
+87,Gez-5 Mah.,yakutiye_erzurum,4154,3,7.26,0.284,49.6,Orta
+88,Ömer Nasuhi Bilmen-5 Mah.,yakutiye_erzurum,3786,12,2.43,0.195,34.0,Kritik
+89,Şükrüpaşa-5 Mah.,yakutiye_erzurum,3489,4,5.02,0.139,34.4,Orta
+90,Üniversite-5 Mah.,yakutiye_erzurum,3623,13,2.7,0.45,40.0,Kritik
+91,Kongre-5 Mah.,yakutiye_erzurum,4366,11,1.87,0.245,27.7,Kritik
+92,Yoncalık-5 Mah.,yakutiye_erzurum,5901,20,5.91,0.326,33.2,Yüksek
+93,Çırçır-5 Mah.,yakutiye_erzurum,4219,9,6.64,0.184,52.7,Orta
+94,Gölbaşı-5 Mah.,yakutiye_erzurum,1784,4,4.47,0.19,39.3,Orta
+95,Tebrizkapı-5 Mah.,yakutiye_erzurum,2771,1,5.09,0.352,40.3,Orta
+96,Erzincankapı-5 Mah.,yakutiye_erzurum,4729,6,6.66,0.119,24.1,Düşük
+97,Karskapı-5 Mah.,yakutiye_erzurum,4086,4,2.24,0.119,53.1,Yüksek
+98,Aşağı Mumcu-5 Mah.,yakutiye_erzurum,3471,12,8.44,0.235,20.1,Orta
+99,Yukarı Mumcu-5 Mah.,yakutiye_erzurum,3187,8,4.57,0.085,60.0,Yüksek
+100,Veyisefendi-5 Mah.,yakutiye_erzurum,3653,8,5.24,0.373,42.5,Kritik
+101,Lalapaşa-6 Mah.,yakutiye_erzurum,3312,15,3.59,0.35,50.1,Kritik
+102,Muratpaşa-6 Mah.,yakutiye_erzurum,4167,12,6.71,0.075,53.3,Yüksek
+103,Kazım Karabekir-6 Mah.,yakutiye_erzurum,2951,9,7.71,0.273,34.0,Orta
+104,Rabia Ana-6 Mah.,yakutiye_erzurum,3032,7,4.87,0.281,25.1,Orta
+105,Kurtuluş-6 Mah.,yakutiye_erzurum,5168,9,4.9,0.45,26.9,Yüksek
+106,Mahallebaşı-6 Mah.,yakutiye_erzurum,3985,7,7.47,0.249,43.1,Orta
+107,Gez-6 Mah.,yakutiye_erzurum,5435,1,2.37,0.316,22.8,Yüksek
+108,Ömer Nasuhi Bilmen-6 Mah.,yakutiye_erzurum,2702,7,1.0,0.238,24.1,Yüksek
+109,Şükrüpaşa-6 Mah.,yakutiye_erzurum,3905,3,3.26,0.443,38.7,Yüksek
+110,Üniversite-6 Mah.,yakutiye_erzurum,5521,17,6.83,0.45,53.3,Kritik
+111,Kongre-6 Mah.,yakutiye_erzurum,2595,12,3.6,0.225,37.9,Yüksek
+112,Yoncalık-6 Mah.,yakutiye_erzurum,3030,5,1.93,0.114,33.4,Orta
+113,Çırçır-6 Mah.,yakutiye_erzurum,4434,4,6.78,0.156,19.4,Düşük
+114,Gölbaşı-6 Mah.,yakutiye_erzurum,800,9,3.28,0.212,50.6,Yüksek
+115,Tebrizkapı-6 Mah.,yakutiye_erzurum,2530,17,4.15,0.13,53.7,Kritik
+116,Erzincankapı-6 Mah.,yakutiye_erzurum,2248,5,5.01,0.369,44.3,Orta
+117,Karskapı-6 Mah.,yakutiye_erzurum,3132,4,6.6,0.224,38.8,Orta
+118,Aşağı Mumcu-6 Mah.,yakutiye_erzurum,5649,11,7.85,0.05,37.3,Yüksek
+119,Yukarı Mumcu-6 Mah.,yakutiye_erzurum,6205,15,4.09,0.188,13.5,Orta
+120,Veyisefendi-6 Mah.,yakutiye_erzurum,1900,9,1.0,0.337,21.0,Yüksek
+121,Lalapaşa-7 Mah.,yakutiye_erzurum,2796,3,3.55,0.188,38.9,Orta
+122,Muratpaşa-7 Mah.,yakutiye_erzurum,2197,6,1.51,0.253,32.4,Yüksek
+123,Kazım Karabekir-7 Mah.,yakutiye_erzurum,1741,15,6.05,0.407,31.2,Orta
+124,Rabia Ana-7 Mah.,yakutiye_erzurum,3936,6,10.0,0.226,30.7,Düşük
+125,Kurtuluş-7 Mah.,yakutiye_erzurum,3811,22,4.23,0.205,45.9,Kritik
+126,Mahallebaşı-7 Mah.,yakutiye_erzurum,2749,11,8.16,0.45,39.3,Yüksek
+127,Gez-7 Mah.,yakutiye_erzurum,3828,13,5.77,0.45,31.9,Yüksek
+128,Ömer Nasuhi Bilmen-7 Mah.,yakutiye_erzurum,5110,4,2.99,0.203,9.7,Orta
+129,Şükrüpaşa-7 Mah.,yakutiye_erzurum,3035,13,7.82,0.241,43.0,Yüksek
+130,Üniversite-7 Mah.,yakutiye_erzurum,3287,12,10.0,0.062,60.0,Yüksek
+131,Kongre-7 Mah.,yakutiye_erzurum,3340,7,6.0,0.45,46.0,Orta
+132,Yoncalık-7 Mah.,yakutiye_erzurum,2907,4,1.34,0.306,17.8,Yüksek
+133,Çırçır-7 Mah.,yakutiye_erzurum,3822,3,4.77,0.192,26.3,Düşük
+134,Gölbaşı-7 Mah.,yakutiye_erzurum,3147,6,4.84,0.37,46.5,Yüksek
+135,Tebrizkapı-7 Mah.,yakutiye_erzurum,3966,16,2.14,0.197,48.6,Kritik
+136,Erzincankapı-7 Mah.,yakutiye_erzurum,3023,8,1.75,0.179,35.5,Yüksek
+137,Karskapı-7 Mah.,yakutiye_erzurum,2126,15,5.86,0.268,20.1,Orta
+138,Aşağı Mumcu-7 Mah.,yakutiye_erzurum,3768,3,2.38,0.128,31.2,Orta
+139,Yukarı Mumcu-7 Mah.,yakutiye_erzurum,3237,22,5.26,0.45,36.7,Kritik
+140,Veyisefendi-7 Mah.,yakutiye_erzurum,2842,8,7.58,0.45,41.2,Orta
+141,Lalapaşa-8 Mah.,yakutiye_erzurum,1610,22,6.82,0.356,32.6,Yüksek
+142,Muratpaşa-8 Mah.,yakutiye_erzurum,800,5,6.01,0.113,16.1,Düşük
+143,Kazım Karabekir-8 Mah.,yakutiye_erzurum,4418,15,4.2,0.353,25.7,Yüksek
+144,Rabia Ana-8 Mah.,yakutiye_erzurum,4358,2,4.59,0.411,34.4,Yüksek
+145,Kurtuluş-8 Mah.,yakutiye_erzurum,3801,18,6.37,0.278,46.3,Kritik
+146,Mahallebaşı-8 Mah.,yakutiye_erzurum,1289,3,3.42,0.268,54.5,Orta
+147,Gez-8 Mah.,yakutiye_erzurum,4942,19,4.38,0.389,29.0,Kritik
+148,Ömer Nasuhi Bilmen-8 Mah.,yakutiye_erzurum,3238,9,6.32,0.246,43.9,Yüksek
+149,Şükrüpaşa-8 Mah.,yakutiye_erzurum,4941,1,5.96,0.446,33.8,Düşük
+150,Üniversite-8 Mah.,yakutiye_erzurum,800,16,4.63,0.232,14.6,Yüksek
+151,Kongre-8 Mah.,yakutiye_erzurum,4995,8,3.93,0.428,13.6,Orta
+152,Yoncalık-8 Mah.,yakutiye_erzurum,4390,10,2.57,0.172,36.9,Yüksek
+153,Çırçır-8 Mah.,yakutiye_erzurum,2286,8,5.41,0.443,38.7,Yüksek
+154,Gölbaşı-8 Mah.,yakutiye_erzurum,1124,4,7.93,0.207,32.2,Düşük
+155,Tebrizkapı-8 Mah.,yakutiye_erzurum,1019,3,5.51,0.138,11.4,Düşük
+156,Erzincankapı-8 Mah.,yakutiye_erzurum,2584,10,5.64,0.444,31.9,Orta
+157,Karskapı-8 Mah.,yakutiye_erzurum,4229,8,5.39,0.154,47.6,Yüksek
+158,Aşağı Mumcu-8 Mah.,yakutiye_erzurum,6088,18,2.94,0.186,33.6,Kritik
+159,Yukarı Mumcu-8 Mah.,yakutiye_erzurum,2551,16,4.66,0.178,40.6,Kritik
+160,Veyisefendi-8 Mah.,yakutiye_erzurum,2176,6,3.97,0.403,26.6,Orta
+161,Lalapaşa-9 Mah.,yakutiye_erzurum,5779,22,5.26,0.153,20.3,Kritik
+162,Muratpaşa-9 Mah.,yakutiye_erzurum,4521,4,4.06,0.165,37.9,Orta
+163,Kazım Karabekir-9 Mah.,yakutiye_erzurum,1673,21,5.32,0.252,37.9,Kritik
+164,Rabia Ana-9 Mah.,yakutiye_erzurum,3288,11,1.0,0.219,28.2,Yüksek
+165,Kurtuluş-9 Mah.,yakutiye_erzurum,2858,6,1.0,0.299,8.6,Yüksek
+166,Mahallebaşı-9 Mah.,yakutiye_erzurum,3289,10,6.63,0.377,44.0,Yüksek
+167,Gez-9 Mah.,yakutiye_erzurum,2024,14,8.69,0.123,19.5,Düşük
+168,Ömer Nasuhi Bilmen-9 Mah.,yakutiye_erzurum,3427,10,8.5,0.15,14.5,Düşük
+169,Şükrüpaşa-9 Mah.,yakutiye_erzurum,3347,3,6.62,0.193,40.2,Düşük
+170,Üniversite-9 Mah.,yakutiye_erzurum,4813,11,6.61,0.099,36.0,Yüksek
+171,Kongre-9 Mah.,yakutiye_erzurum,2762,10,3.81,0.245,43.5,Yüksek
+172,Yoncalık-9 Mah.,yakutiye_erzurum,942,14,4.05,0.241,36.6,Yüksek
+173,Çırçır-9 Mah.,yakutiye_erzurum,4785,5,1.0,0.334,28.2,Yüksek
+174,Gölbaşı-9 Mah.,yakutiye_erzurum,4853,13,6.52,0.121,39.7,Yüksek
+175,Tebrizkapı-9 Mah.,yakutiye_erzurum,4100,17,1.73,0.247,33.3,Kritik
+176,Erzincankapı-9 Mah.,yakutiye_erzurum,1825,15,1.15,0.142,54.9,Kritik
+177,Karskapı-9 Mah.,yakutiye_erzurum,2317,5,5.32,0.136,24.2,Düşük
+178,Aşağı Mumcu-9 Mah.,yakutiye_erzurum,6201,9,1.01,0.237,18.4,Yüksek
+179,Yukarı Mumcu-9 Mah.,yakutiye_erzurum,3538,5,4.56,0.156,28.4,Düşük
+180,Veyisefendi-9 Mah.,yakutiye_erzurum,2855,9,2.02,0.319,40.4,Kritik
+181,Lalapaşa-10 Mah.,yakutiye_erzurum,3345,7,4.43,0.331,39.1,Yüksek
+182,Muratpaşa-10 Mah.,yakutiye_erzurum,4699,9,5.8,0.134,25.3,Düşük
+183,Kazım Karabekir-10 Mah.,yakutiye_erzurum,1263,18,2.54,0.45,42.6,Kritik
+184,Rabia Ana-10 Mah.,yakutiye_erzurum,3530,9,6.44,0.366,33.1,Orta
+185,Kurtuluş-10 Mah.,yakutiye_erzurum,4119,1,4.0,0.347,35.5,Yüksek
+186,Mahallebaşı-10 Mah.,yakutiye_erzurum,4745,4,7.22,0.387,21.1,Düşük
+187,Gez-10 Mah.,yakutiye_erzurum,3448,3,2.28,0.353,27.6,Yüksek
+188,Ömer Nasuhi Bilmen-10 Mah.,yakutiye_erzurum,1715,2,5.73,0.303,33.6,Düşük
+189,Şükrüpaşa-10 Mah.,yakutiye_erzurum,2803,3,4.5,0.255,6.0,Düşük
+190,Üniversite-10 Mah.,yakutiye_erzurum,3861,3,7.45,0.375,40.1,Orta
+191,Kongre-10 Mah.,yakutiye_erzurum,3491,15,6.9,0.328,24.7,Orta
+192,Yoncalık-10 Mah.,yakutiye_erzurum,2557,21,3.26,0.238,36.6,Kritik
+193,Çırçır-10 Mah.,yakutiye_erzurum,3390,9,6.88,0.378,33.6,Orta
+194,Gölbaşı-10 Mah.,yakutiye_erzurum,2540,12,5.33,0.45,29.4,Yüksek
+195,Tebrizkapı-10 Mah.,yakutiye_erzurum,3762,19,4.34,0.45,21.7,Kritik
+196,Erzincankapı-10 Mah.,yakutiye_erzurum,3484,8,3.15,0.112,23.5,Orta
+197,Karskapı-10 Mah.,yakutiye_erzurum,2543,13,6.56,0.165,24.4,Orta
+198,Aşağı Mumcu-10 Mah.,yakutiye_erzurum,1737,7,5.87,0.221,29.1,Düşük
+199,Yukarı Mumcu-10 Mah.,yakutiye_erzurum,800,4,5.14,0.139,43.4,Orta
+200,Veyisefendi-10 Mah.,yakutiye_erzurum,3353,10,4.69,0.308,31.7,Orta
+201,Müftü Solakzade Mah.,palandoken_erzurum,4867,6,6.61,0.263,43.8,Orta
+202,Yunus Emre Mah.,palandoken_erzurum,3320,8,4.11,0.128,16.7,Düşük
+203,Hüseyin Avni Ulaş Mah.,palandoken_erzurum,3518,12,6.24,0.414,15.0,Orta
+204,Adnan Menderes Mah.,palandoken_erzurum,3169,4,8.43,0.122,18.9,Düşük
+205,Abdurrahman Gazi Mah.,palandoken_erzurum,3220,17,5.41,0.255,31.3,Yüksek
+206,Yenişehir Mah.,palandoken_erzurum,4098,1,5.92,0.182,24.2,Düşük
+207,Yıldızkent Mah.,palandoken_erzurum,3903,3,7.69,0.364,19.9,Düşük
+208,Kayakyolu Mah.,palandoken_erzurum,3319,16,6.65,0.166,6.5,Orta
+209,Osman Bektaş Mah.,palandoken_erzurum,5043,6,7.73,0.45,20.6,Orta
+210,Maksut Efendi Mah.,palandoken_erzurum,2669,10,10.0,0.231,30.6,Düşük
+211,Tuzcu Mah.,palandoken_erzurum,4019,10,6.53,0.45,41.8,Yüksek
+212,Dereboğazı Mah.,palandoken_erzurum,4049,1,5.99,0.45,26.6,Düşük
+213,Tekederesi Mah.,palandoken_erzurum,6500,14,7.54,0.45,37.6,Kritik
+214,Börekli Mah.,palandoken_erzurum,2296,20,7.1,0.304,5.0,Orta
+215,Güzelyurt Mah.,palandoken_erzurum,5053,21,3.3,0.107,41.6,Kritik
+216,Taşlıgüney Mah.,palandoken_erzurum,4443,3,5.34,0.45,17.9,Orta
+217,Konaklı Mah.,palandoken_erzurum,2903,14,4.41,0.45,41.6,Kritik
+218,Hacısalih Efendi Mah.,palandoken_erzurum,4323,2,3.56,0.134,34.7,Orta
+219,Kümbet Mah.,palandoken_erzurum,3707,5,6.92,0.142,5.0,Düşük
+220,Palandöken Merkez Mah.,palandoken_erzurum,5584,2,8.15,0.45,5.0,Düşük
+221,Müftü Solakzade-2 Mah.,palandoken_erzurum,5547,6,8.21,0.45,7.2,Düşük
+222,Yunus Emre-2 Mah.,palandoken_erzurum,3448,7,3.34,0.287,34.4,Yüksek
+223,Hüseyin Avni Ulaş-2 Mah.,palandoken_erzurum,4488,22,4.55,0.38,34.0,Kritik
+224,Adnan Menderes-2 Mah.,palandoken_erzurum,3429,15,1.36,0.108,11.5,Yüksek
+225,Abdurrahman Gazi-2 Mah.,palandoken_erzurum,2661,18,5.64,0.178,15.2,Orta
+226,Yenişehir-2 Mah.,palandoken_erzurum,3606,13,9.78,0.154,25.5,Orta
+227,Yıldızkent-2 Mah.,palandoken_erzurum,5297,8,3.99,0.261,25.4,Orta
+228,Kayakyolu-2 Mah.,palandoken_erzurum,5086,12,7.92,0.242,31.7,Yüksek
+229,Osman Bektaş-2 Mah.,palandoken_erzurum,2427,22,7.45,0.26,34.2,Yüksek
+230,Maksut Efendi-2 Mah.,palandoken_erzurum,5884,7,9.95,0.355,20.0,Orta
+231,Tuzcu-2 Mah.,palandoken_erzurum,3654,9,8.0,0.129,33.2,Düşük
+232,Dereboğazı-2 Mah.,palandoken_erzurum,4441,8,4.88,0.437,25.6,Orta
+233,Tekederesi-2 Mah.,palandoken_erzurum,3864,6,7.53,0.384,44.3,Yüksek
+234,Börekli-2 Mah.,palandoken_erzurum,1934,9,1.44,0.257,29.4,Yüksek
+235,Güzelyurt-2 Mah.,palandoken_erzurum,2117,4,8.76,0.146,33.0,Düşük
+236,Taşlıgüney-2 Mah.,palandoken_erzurum,5344,10,3.68,0.434,16.3,Yüksek
+237,Konaklı-2 Mah.,palandoken_erzurum,800,16,8.85,0.174,14.1,Orta
+238,Hacısalih Efendi-2 Mah.,palandoken_erzurum,1370,2,4.21,0.246,39.1,Orta
+239,Kümbet-2 Mah.,palandoken_erzurum,2307,5,6.09,0.128,16.4,Düşük
+240,Palandöken Merkez-2 Mah.,palandoken_erzurum,1869,8,8.22,0.406,19.4,Düşük
+241,Müftü Solakzade-3 Mah.,palandoken_erzurum,1894,4,5.24,0.413,13.3,Düşük
+242,Yunus Emre-3 Mah.,palandoken_erzurum,2101,8,6.22,0.128,17.9,Düşük
+243,Hüseyin Avni Ulaş-3 Mah.,palandoken_erzurum,2687,9,4.98,0.204,21.0,Orta
+244,Adnan Menderes-3 Mah.,palandoken_erzurum,3829,21,1.52,0.315,18.0,Kritik
+245,Abdurrahman Gazi-3 Mah.,palandoken_erzurum,800,7,1.21,0.119,45.2,Yüksek
+246,Yenişehir-3 Mah.,palandoken_erzurum,3511,11,7.57,0.093,24.7,Orta
+247,Yıldızkent-3 Mah.,palandoken_erzurum,3738,7,7.23,0.247,28.5,Orta
+248,Kayakyolu-3 Mah.,palandoken_erzurum,1725,9,1.61,0.293,24.8,Yüksek
+249,Osman Bektaş-3 Mah.,palandoken_erzurum,1604,3,4.54,0.313,59.0,Orta
+250,Maksut Efendi-3 Mah.,palandoken_erzurum,4238,4,7.94,0.422,36.7,Orta
+251,Tuzcu-3 Mah.,palandoken_erzurum,952,9,2.85,0.268,18.0,Yüksek
+252,Dereboğazı-3 Mah.,palandoken_erzurum,4589,5,1.41,0.387,34.5,Kritik
+253,Tekederesi-3 Mah.,palandoken_erzurum,2680,22,4.53,0.209,33.5,Yüksek
+254,Börekli-3 Mah.,palandoken_erzurum,3436,8,4.27,0.203,20.3,Orta
+255,Güzelyurt-3 Mah.,palandoken_erzurum,2469,12,6.92,0.134,14.2,Düşük
+256,Taşlıgüney-3 Mah.,palandoken_erzurum,5802,1,2.44,0.2,27.1,Orta
+257,Konaklı-3 Mah.,palandoken_erzurum,4430,13,2.06,0.364,25.5,Kritik
+258,Hacısalih Efendi-3 Mah.,palandoken_erzurum,886,22,7.86,0.322,34.2,Kritik
+259,Kümbet-3 Mah.,palandoken_erzurum,3409,7,6.93,0.423,18.9,Orta
+260,Palandöken Merkez-3 Mah.,palandoken_erzurum,3075,19,6.16,0.262,7.9,Orta
+261,Müftü Solakzade-4 Mah.,palandoken_erzurum,6500,3,6.77,0.378,18.2,Düşük
+262,Yunus Emre-4 Mah.,palandoken_erzurum,3469,1,4.36,0.144,36.8,Orta
+263,Hüseyin Avni Ulaş-4 Mah.,palandoken_erzurum,3740,11,4.69,0.186,18.4,Orta
+264,Adnan Menderes-4 Mah.,palandoken_erzurum,4719,9,7.46,0.139,21.7,Düşük
+265,Abdurrahman Gazi-4 Mah.,palandoken_erzurum,3329,3,4.48,0.45,52.3,Yüksek
+266,Yenişehir-4 Mah.,palandoken_erzurum,1821,15,6.12,0.145,37.4,Orta
+267,Yıldızkent-4 Mah.,palandoken_erzurum,2848,4,8.31,0.45,45.5,Orta
+268,Kayakyolu-4 Mah.,palandoken_erzurum,5681,18,4.93,0.153,36.4,Kritik
+269,Osman Bektaş-4 Mah.,palandoken_erzurum,4394,6,1.0,0.135,52.4,Yüksek
+270,Maksut Efendi-4 Mah.,palandoken_erzurum,3741,5,1.92,0.269,40.4,Yüksek
+271,Tuzcu-4 Mah.,palandoken_erzurum,2453,9,3.8,0.129,47.1,Yüksek
+272,Dereboğazı-4 Mah.,palandoken_erzurum,1384,6,9.25,0.231,26.2,Düşük
+273,Tekederesi-4 Mah.,palandoken_erzurum,2188,3,7.48,0.173,6.9,Düşük
+274,Börekli-4 Mah.,palandoken_erzurum,800,16,7.3,0.45,39.8,Kritik
+275,Güzelyurt-4 Mah.,palandoken_erzurum,4832,10,4.38,0.45,27.2,Yüksek
+276,Taşlıgüney-4 Mah.,palandoken_erzurum,2080,10,6.92,0.087,28.8,Düşük
+277,Konaklı-4 Mah.,palandoken_erzurum,3195,18,3.55,0.214,33.8,Yüksek
+278,Hacısalih Efendi-4 Mah.,palandoken_erzurum,4743,4,5.43,0.223,18.3,Düşük
+279,Kümbet-4 Mah.,palandoken_erzurum,3588,22,4.93,0.22,16.0,Kritik
+280,Palandöken Merkez-4 Mah.,palandoken_erzurum,1021,13,3.63,0.343,20.9,Yüksek
+281,Müftü Solakzade-5 Mah.,palandoken_erzurum,2542,6,2.93,0.114,18.4,Orta
+282,Yunus Emre-5 Mah.,palandoken_erzurum,5948,3,4.09,0.111,26.1,Düşük
+283,Hüseyin Avni Ulaş-5 Mah.,palandoken_erzurum,3491,3,6.14,0.328,36.7,Düşük
+284,Adnan Menderes-5 Mah.,palandoken_erzurum,2105,3,6.03,0.308,26.4,Düşük
+285,Abdurrahman Gazi-5 Mah.,palandoken_erzurum,3836,13,5.72,0.249,40.9,Yüksek
+286,Yenişehir-5 Mah.,palandoken_erzurum,3025,22,6.19,0.161,50.1,Kritik
+287,Yıldızkent-5 Mah.,palandoken_erzurum,1981,11,4.2,0.176,17.9,Orta
+288,Kayakyolu-5 Mah.,palandoken_erzurum,4104,13,6.38,0.203,40.8,Yüksek
+289,Osman Bektaş-5 Mah.,palandoken_erzurum,3357,13,7.59,0.242,7.5,Orta
+290,Maksut Efendi-5 Mah.,palandoken_erzurum,4300,2,3.94,0.31,28.1,Düşük
+291,Tuzcu-5 Mah.,palandoken_erzurum,4834,3,7.96,0.146,41.4,Düşük
+292,Dereboğazı-5 Mah.,palandoken_erzurum,3995,10,4.34,0.209,40.2,Orta
+293,Tekederesi-5 Mah.,palandoken_erzurum,5051,22,8.88,0.416,19.3,Yüksek
+294,Börekli-5 Mah.,palandoken_erzurum,4192,2,9.07,0.156,41.3,Düşük
+295,Güzelyurt-5 Mah.,palandoken_erzurum,1630,16,6.2,0.253,9.5,Orta
+296,Taşlıgüney-5 Mah.,palandoken_erzurum,4966,8,7.82,0.246,15.6,Orta
+297,Konaklı-5 Mah.,palandoken_erzurum,1716,10,4.47,0.295,16.4,Orta
+298,Hacısalih Efendi-5 Mah.,palandoken_erzurum,3042,6,3.0,0.425,49.7,Kritik
+299,Kümbet-5 Mah.,palandoken_erzurum,5191,5,2.47,0.45,30.6,Yüksek
+300,Palandöken Merkez-5 Mah.,palandoken_erzurum,2454,12,5.46,0.17,39.2,Yüksek
+301,Müftü Solakzade-6 Mah.,palandoken_erzurum,4048,11,3.28,0.165,28.8,Yüksek
+302,Yunus Emre-6 Mah.,palandoken_erzurum,3065,5,7.38,0.086,38.8,Düşük
+303,Hüseyin Avni Ulaş-6 Mah.,palandoken_erzurum,3392,5,5.64,0.269,23.3,Düşük
+304,Adnan Menderes-6 Mah.,palandoken_erzurum,1735,2,7.36,0.45,30.3,Düşük
+305,Abdurrahman Gazi-6 Mah.,palandoken_erzurum,1970,8,7.5,0.372,43.4,Yüksek
+306,Yenişehir-6 Mah.,palandoken_erzurum,3540,8,6.1,0.22,23.3,Orta
+307,Yıldızkent-6 Mah.,palandoken_erzurum,2930,2,4.26,0.208,14.5,Düşük
+308,Kayakyolu-6 Mah.,palandoken_erzurum,3771,22,5.43,0.334,20.4,Yüksek
+309,Osman Bektaş-6 Mah.,palandoken_erzurum,2146,3,6.98,0.269,32.2,Düşük
+310,Maksut Efendi-6 Mah.,palandoken_erzurum,4825,2,7.23,0.444,5.0,Düşük
+311,Tuzcu-6 Mah.,palandoken_erzurum,1696,8,7.77,0.261,40.8,Orta
+312,Dereboğazı-6 Mah.,palandoken_erzurum,3844,10,9.92,0.245,28.4,Düşük
+313,Tekederesi-6 Mah.,palandoken_erzurum,2355,9,10.0,0.45,41.4,Orta
+314,Börekli-6 Mah.,palandoken_erzurum,4718,5,1.96,0.277,16.0,Orta
+315,Güzelyurt-6 Mah.,palandoken_erzurum,2969,13,2.35,0.098,44.7,Kritik
+316,Taşlıgüney-6 Mah.,palandoken_erzurum,4657,2,8.12,0.268,24.1,Düşük
+317,Konaklı-6 Mah.,palandoken_erzurum,2576,14,8.61,0.295,28.2,Orta
+318,Hacısalih Efendi-6 Mah.,palandoken_erzurum,1914,7,8.91,0.182,34.7,Düşük
+319,Kümbet-6 Mah.,palandoken_erzurum,4221,3,9.39,0.195,33.6,Düşük
+320,Palandöken Merkez-6 Mah.,palandoken_erzurum,4859,10,6.63,0.201,27.5,Düşük
+321,Müftü Solakzade-7 Mah.,palandoken_erzurum,1965,21,2.56,0.06,44.0,Kritik
+322,Yunus Emre-7 Mah.,palandoken_erzurum,1363,15,7.59,0.144,32.3,Orta
+323,Hüseyin Avni Ulaş-7 Mah.,palandoken_erzurum,5627,16,6.91,0.124,39.0,Kritik
+324,Adnan Menderes-7 Mah.,palandoken_erzurum,3894,12,7.25,0.271,48.8,Kritik
+325,Abdurrahman Gazi-7 Mah.,palandoken_erzurum,4011,14,7.41,0.291,5.0,Orta
+326,Yenişehir-7 Mah.,palandoken_erzurum,4108,3,10.0,0.235,13.7,Düşük
+327,Yıldızkent-7 Mah.,palandoken_erzurum,2506,8,9.74,0.165,19.6,Düşük
+328,Kayakyolu-7 Mah.,palandoken_erzurum,4703,20,7.45,0.068,35.4,Yüksek
+329,Osman Bektaş-7 Mah.,palandoken_erzurum,2628,1,8.34,0.184,18.8,Düşük
+330,Maksut Efendi-7 Mah.,palandoken_erzurum,3207,22,3.47,0.333,18.5,Yüksek
+331,Tuzcu-7 Mah.,palandoken_erzurum,1428,7,6.15,0.068,18.6,Düşük
+332,Dereboğazı-7 Mah.,palandoken_erzurum,5363,6,5.72,0.346,35.1,Yüksek
+333,Tekederesi-7 Mah.,palandoken_erzurum,6077,4,5.63,0.271,6.4,Düşük
+334,Börekli-7 Mah.,palandoken_erzurum,800,9,6.81,0.432,13.4,Düşük
+335,Güzelyurt-7 Mah.,palandoken_erzurum,3415,5,5.91,0.183,32.6,Düşük
+336,Taşlıgüney-7 Mah.,palandoken_erzurum,4341,8,2.56,0.45,13.2,Yüksek
+337,Konaklı-7 Mah.,palandoken_erzurum,2007,5,6.8,0.187,23.4,Düşük
+338,Hacısalih Efendi-7 Mah.,palandoken_erzurum,3086,9,3.62,0.302,27.6,Orta
+339,Kümbet-7 Mah.,palandoken_erzurum,4621,7,6.13,0.301,36.1,Orta
+340,Palandöken Merkez-7 Mah.,palandoken_erzurum,3402,6,9.15,0.279,5.0,Düşük
+341,Müftü Solakzade-8 Mah.,palandoken_erzurum,2768,2,3.93,0.45,36.9,Orta
+342,Yunus Emre-8 Mah.,palandoken_erzurum,3011,3,1.49,0.181,26.2,Orta
+343,Hüseyin Avni Ulaş-8 Mah.,palandoken_erzurum,3946,15,4.59,0.094,14.8,Orta
+344,Adnan Menderes-8 Mah.,palandoken_erzurum,3196,1,1.34,0.162,50.2,Orta
+345,Abdurrahman Gazi-8 Mah.,palandoken_erzurum,5545,6,2.2,0.303,26.4,Kritik
+346,Yenişehir-8 Mah.,palandoken_erzurum,2980,10,1.0,0.162,30.5,Orta
+347,Yıldızkent-8 Mah.,palandoken_erzurum,2944,17,5.46,0.289,43.0,Kritik
+348,Kayakyolu-8 Mah.,palandoken_erzurum,2822,7,6.13,0.35,24.7,Orta
+349,Osman Bektaş-8 Mah.,palandoken_erzurum,3708,12,4.87,0.233,51.1,Kritik
+350,Maksut Efendi-8 Mah.,palandoken_erzurum,3163,22,3.73,0.435,28.2,Kritik
+351,Tuzcu-8 Mah.,palandoken_erzurum,3314,6,2.81,0.225,12.8,Orta
+352,Dereboğazı-8 Mah.,palandoken_erzurum,3756,12,3.24,0.279,21.8,Yüksek
+353,Tekederesi-8 Mah.,palandoken_erzurum,1412,10,8.84,0.343,14.2,Düşük
+354,Börekli-8 Mah.,palandoken_erzurum,2247,3,1.0,0.226,50.3,Yüksek
+355,Güzelyurt-8 Mah.,palandoken_erzurum,4231,13,5.07,0.154,13.5,Orta
+356,Taşlıgüney-8 Mah.,palandoken_erzurum,6500,6,1.0,0.262,32.1,Yüksek
+357,Konaklı-8 Mah.,palandoken_erzurum,1702,13,7.64,0.45,13.3,Orta
+358,Hacısalih Efendi-8 Mah.,palandoken_erzurum,4893,11,8.36,0.21,23.0,Orta
+359,Kümbet-8 Mah.,palandoken_erzurum,5093,8,1.07,0.292,26.1,Kritik
+360,Palandöken Merkez-8 Mah.,palandoken_erzurum,4732,15,3.69,0.358,23.9,Yüksek
+361,Müftü Solakzade-9 Mah.,palandoken_erzurum,1785,5,2.0,0.178,30.8,Orta
+362,Yunus Emre-9 Mah.,palandoken_erzurum,4379,13,5.01,0.259,12.4,Orta
+363,Hüseyin Avni Ulaş-9 Mah.,palandoken_erzurum,1983,10,4.9,0.21,23.8,Düşük
+364,Adnan Menderes-9 Mah.,palandoken_erzurum,3667,14,10.0,0.441,16.1,Orta
+365,Abdurrahman Gazi-9 Mah.,palandoken_erzurum,3671,13,5.99,0.181,27.1,Orta
+366,Yenişehir-9 Mah.,palandoken_erzurum,1332,2,3.38,0.185,11.1,Düşük
+367,Yıldızkent-9 Mah.,palandoken_erzurum,4162,5,10.0,0.256,25.0,Düşük
+368,Kayakyolu-9 Mah.,palandoken_erzurum,1904,7,4.3,0.179,32.2,Düşük
+369,Osman Bektaş-9 Mah.,palandoken_erzurum,3844,14,6.95,0.178,18.8,Orta
+370,Maksut Efendi-9 Mah.,palandoken_erzurum,2105,8,1.0,0.231,11.2,Orta
+371,Tuzcu-9 Mah.,palandoken_erzurum,2602,6,8.15,0.377,26.7,Düşük
+372,Dereboğazı-9 Mah.,palandoken_erzurum,2660,13,5.74,0.14,34.2,Orta
+373,Tekederesi-9 Mah.,palandoken_erzurum,2981,12,3.81,0.397,43.6,Kritik
+374,Börekli-9 Mah.,palandoken_erzurum,4110,12,6.86,0.116,17.8,Orta
+375,Güzelyurt-9 Mah.,palandoken_erzurum,4362,4,7.32,0.256,14.3,Düşük
+376,Taşlıgüney-9 Mah.,palandoken_erzurum,3807,8,4.2,0.45,25.1,Yüksek
+377,Konaklı-9 Mah.,palandoken_erzurum,2748,19,5.82,0.45,45.9,Kritik
+378,Hacısalih Efendi-9 Mah.,palandoken_erzurum,2306,5,8.68,0.45,33.9,Düşük
+379,Kümbet-9 Mah.,palandoken_erzurum,3741,3,5.38,0.263,17.3,Düşük
+380,Palandöken Merkez-9 Mah.,palandoken_erzurum,3894,10,3.79,0.45,26.6,Yüksek
+381,Müftü Solakzade-10 Mah.,palandoken_erzurum,2766,5,7.91,0.43,16.0,Düşük
+382,Yunus Emre-10 Mah.,palandoken_erzurum,800,10,1.02,0.222,27.1,Yüksek
+383,Hüseyin Avni Ulaş-10 Mah.,palandoken_erzurum,2801,8,6.87,0.228,42.7,Yüksek
+384,Adnan Menderes-10 Mah.,palandoken_erzurum,2739,21,10.0,0.109,52.4,Yüksek
+385,Abdurrahman Gazi-10 Mah.,palandoken_erzurum,4985,13,8.84,0.373,26.0,Yüksek
+386,Yenişehir-10 Mah.,palandoken_erzurum,2069,3,6.11,0.213,46.1,Düşük
+387,Yıldızkent-10 Mah.,palandoken_erzurum,3999,15,8.17,0.398,20.9,Orta
+388,Kayakyolu-10 Mah.,palandoken_erzurum,2607,4,8.26,0.304,51.0,Düşük
+389,Osman Bektaş-10 Mah.,palandoken_erzurum,4410,7,3.4,0.348,21.7,Yüksek
+390,Maksut Efendi-10 Mah.,palandoken_erzurum,2313,7,4.58,0.063,32.9,Düşük
+391,Tuzcu-10 Mah.,palandoken_erzurum,5732,7,8.12,0.168,30.4,Düşük
+392,Dereboğazı-10 Mah.,palandoken_erzurum,800,10,5.7,0.278,20.0,Düşük
+393,Tekederesi-10 Mah.,palandoken_erzurum,2262,9,5.87,0.109,34.4,Orta
+394,Börekli-10 Mah.,palandoken_erzurum,1571,20,6.93,0.179,23.8,Orta
+395,Güzelyurt-10 Mah.,palandoken_erzurum,3182,6,6.42,0.134,24.4,Düşük
+396,Taşlıgüney-10 Mah.,palandoken_erzurum,1176,3,7.54,0.123,31.4,Düşük
+397,Konaklı-10 Mah.,palandoken_erzurum,800,15,5.19,0.353,12.2,Yüksek
+398,Hacısalih Efendi-10 Mah.,palandoken_erzurum,800,2,4.51,0.102,18.0,Düşük
+399,Kümbet-10 Mah.,palandoken_erzurum,2889,12,9.27,0.353,11.9,Orta
+400,Palandöken Merkez-10 Mah.,palandoken_erzurum,2626,4,5.49,0.128,43.5,Orta
+401,Saltuklu Mah.,aziziye_erzurum,3219,2,5.69,0.346,40.1,Orta
+402,Selçuklu Mah.,aziziye_erzurum,5269,16,2.73,0.139,5.9,Kritik
+403,Gezköy Mah.,aziziye_erzurum,3222,2,6.87,0.45,5.8,Düşük
+404,Ilıca Mah.,aziziye_erzurum,800,7,6.23,0.133,24.1,Düşük
+405,Dadaşkent Mah.,aziziye_erzurum,1350,10,10.0,0.211,29.0,Düşük
+406,Eski Mahalle Mah.,aziziye_erzurum,2405,14,5.97,0.265,14.2,Orta
+407,Yeni Mahalle Mah.,aziziye_erzurum,2316,11,4.81,0.318,29.6,Yüksek
+408,Kahramanlar Mah.,aziziye_erzurum,2370,21,6.98,0.271,11.4,Orta
+409,Ömertepe Mah.,aziziye_erzurum,2606,1,4.85,0.153,14.9,Düşük
+410,Çiğdemli Mah.,aziziye_erzurum,1838,4,5.4,0.279,36.4,Orta
+411,Alaca Mah.,aziziye_erzurum,2881,2,7.81,0.142,37.5,Düşük
+412,Beypınarı Mah.,aziziye_erzurum,3573,4,8.09,0.409,28.8,Düşük
+413,Eğerti Mah.,aziziye_erzurum,1695,12,6.63,0.061,5.0,Düşük
+414,Gelinkaya Mah.,aziziye_erzurum,2112,14,4.42,0.193,30.0,Orta
+415,Kümbet Mah.,aziziye_erzurum,4234,4,5.48,0.45,32.3,Orta
+416,Söğütlü Mah.,aziziye_erzurum,5681,9,8.4,0.45,33.9,Orta
+417,Tepeköy Mah.,aziziye_erzurum,3515,17,7.08,0.45,21.7,Yüksek
+418,Yarımca Mah.,aziziye_erzurum,3648,6,6.84,0.364,39.3,Yüksek
+419,Yoncalık Mah.,aziziye_erzurum,3364,7,5.73,0.193,18.4,Düşük
+420,Başkent Mah.,aziziye_erzurum,2687,5,9.82,0.45,24.9,Düşük
+421,Saltuklu-2 Mah.,aziziye_erzurum,3863,5,4.39,0.227,8.7,Düşük
+422,Selçuklu-2 Mah.,aziziye_erzurum,800,3,4.61,0.354,23.5,Orta
+423,Gezköy-2 Mah.,aziziye_erzurum,2190,9,3.83,0.4,22.9,Düşük
+424,Ilıca-2 Mah.,aziziye_erzurum,2399,4,5.18,0.173,41.0,Orta
+425,Dadaşkent-2 Mah.,aziziye_erzurum,2158,11,6.63,0.338,9.8,Orta
+426,Eski Mahalle-2 Mah.,aziziye_erzurum,2396,5,4.37,0.123,38.4,Orta
+427,Yeni Mahalle-2 Mah.,aziziye_erzurum,2222,7,7.65,0.235,17.6,Düşük
+428,Kahramanlar-2 Mah.,aziziye_erzurum,4351,11,5.2,0.141,38.4,Yüksek
+429,Ömertepe-2 Mah.,aziziye_erzurum,5672,13,6.66,0.334,19.4,Yüksek
+430,Çiğdemli-2 Mah.,aziziye_erzurum,2833,3,5.25,0.129,19.0,Düşük
+431,Alaca-2 Mah.,aziziye_erzurum,4604,13,5.38,0.238,27.3,Yüksek
+432,Beypınarı-2 Mah.,aziziye_erzurum,1776,2,6.58,0.199,26.2,Düşük
+433,Eğerti-2 Mah.,aziziye_erzurum,2507,9,6.69,0.403,37.8,Orta
+434,Gelinkaya-2 Mah.,aziziye_erzurum,3590,1,7.5,0.278,23.1,Düşük
+435,Kümbet-2 Mah.,aziziye_erzurum,5079,4,6.16,0.094,31.5,Düşük
+436,Söğütlü-2 Mah.,aziziye_erzurum,4362,7,3.97,0.256,18.5,Orta
+437,Tepeköy-2 Mah.,aziziye_erzurum,3279,14,2.94,0.45,24.9,Kritik
+438,Yarımca-2 Mah.,aziziye_erzurum,3242,9,10.0,0.335,15.3,Düşük
+439,Yoncalık-2 Mah.,aziziye_erzurum,4399,5,5.44,0.45,9.9,Düşük
+440,Başkent-2 Mah.,aziziye_erzurum,2235,1,8.76,0.376,9.2,Düşük
+441,Saltuklu-3 Mah.,aziziye_erzurum,4608,12,6.06,0.123,20.9,Orta
+442,Selçuklu-3 Mah.,aziziye_erzurum,2366,5,2.33,0.279,25.1,Orta
+443,Gezköy-3 Mah.,aziziye_erzurum,6422,8,6.41,0.155,36.2,Orta
+444,Ilıca-3 Mah.,aziziye_erzurum,1706,5,4.55,0.237,44.7,Orta
+445,Dadaşkent-3 Mah.,aziziye_erzurum,4111,2,4.08,0.13,28.0,Düşük
+446,Eski Mahalle-3 Mah.,aziziye_erzurum,3402,8,10.0,0.45,22.8,Düşük
+447,Yeni Mahalle-3 Mah.,aziziye_erzurum,3817,3,6.24,0.074,19.6,Düşük
+448,Kahramanlar-3 Mah.,aziziye_erzurum,1393,2,8.75,0.218,12.2,Düşük
+449,Ömertepe-3 Mah.,aziziye_erzurum,2740,5,2.16,0.3,20.6,Yüksek
+450,Çiğdemli-3 Mah.,aziziye_erzurum,6039,18,5.94,0.417,5.0,Yüksek
+451,Alaca-3 Mah.,aziziye_erzurum,3416,1,3.92,0.162,15.6,Düşük
+452,Beypınarı-3 Mah.,aziziye_erzurum,1691,6,5.59,0.272,15.9,Düşük
+453,Eğerti-3 Mah.,aziziye_erzurum,4933,4,6.45,0.135,29.1,Düşük
+454,Gelinkaya-3 Mah.,aziziye_erzurum,4499,2,4.7,0.128,34.1,Orta
+455,Kümbet-3 Mah.,aziziye_erzurum,2925,6,6.99,0.417,13.4,Düşük
+456,Söğütlü-3 Mah.,aziziye_erzurum,1457,2,6.0,0.362,8.5,Düşük
+457,Tepeköy-3 Mah.,aziziye_erzurum,4885,6,5.02,0.382,34.7,Orta
+458,Yarımca-3 Mah.,aziziye_erzurum,1166,12,2.2,0.168,5.0,Orta
+459,Yoncalık-3 Mah.,aziziye_erzurum,4610,3,8.34,0.226,24.4,Düşük
+460,Başkent-3 Mah.,aziziye_erzurum,2734,8,3.59,0.357,28.7,Orta
+461,Saltuklu-4 Mah.,aziziye_erzurum,2318,16,5.89,0.369,29.4,Yüksek
+462,Selçuklu-4 Mah.,aziziye_erzurum,2305,3,6.23,0.157,14.5,Düşük
+463,Gezköy-4 Mah.,aziziye_erzurum,3741,10,6.0,0.236,11.7,Düşük
+464,Ilıca-4 Mah.,aziziye_erzurum,5628,15,6.08,0.178,31.9,Orta
+465,Dadaşkent-4 Mah.,aziziye_erzurum,3315,13,7.35,0.4,26.2,Orta
+466,Eski Mahalle-4 Mah.,aziziye_erzurum,3179,5,7.1,0.4,24.2,Düşük
+467,Yeni Mahalle-4 Mah.,aziziye_erzurum,2517,6,7.06,0.193,17.7,Düşük
+468,Kahramanlar-4 Mah.,aziziye_erzurum,3463,20,6.0,0.117,41.6,Yüksek
+469,Ömertepe-4 Mah.,aziziye_erzurum,2361,11,1.13,0.158,12.2,Yüksek
+470,Çiğdemli-4 Mah.,aziziye_erzurum,1705,15,7.67,0.306,21.5,Orta
+471,Alaca-4 Mah.,aziziye_erzurum,800,5,5.82,0.216,27.0,Düşük
+472,Beypınarı-4 Mah.,aziziye_erzurum,4391,8,6.24,0.266,36.2,Orta
+473,Eğerti-4 Mah.,aziziye_erzurum,2429,6,4.9,0.247,5.0,Düşük
+474,Gelinkaya-4 Mah.,aziziye_erzurum,1362,10,4.74,0.243,39.6,Yüksek
+475,Kümbet-4 Mah.,aziziye_erzurum,4642,1,6.9,0.36,28.8,Düşük
+476,Söğütlü-4 Mah.,aziziye_erzurum,999,5,4.56,0.2,21.6,Düşük
+477,Tepeköy-4 Mah.,aziziye_erzurum,4443,13,6.32,0.45,22.7,Yüksek
+478,Yarımca-4 Mah.,aziziye_erzurum,5443,13,7.12,0.111,35.7,Yüksek
+479,Yoncalık-4 Mah.,aziziye_erzurum,1872,7,1.39,0.271,15.9,Yüksek
+480,Başkent-4 Mah.,aziziye_erzurum,800,8,4.99,0.442,35.8,Yüksek
+481,Saltuklu-5 Mah.,aziziye_erzurum,1929,4,10.0,0.278,25.3,Düşük
+482,Selçuklu-5 Mah.,aziziye_erzurum,3238,11,4.24,0.114,47.5,Kritik
+483,Gezköy-5 Mah.,aziziye_erzurum,5258,12,3.62,0.305,33.9,Yüksek
+484,Ilıca-5 Mah.,aziziye_erzurum,3667,12,4.49,0.099,13.4,Orta
+485,Dadaşkent-5 Mah.,aziziye_erzurum,3862,10,9.88,0.315,28.1,Düşük
+486,Eski Mahalle-5 Mah.,aziziye_erzurum,3590,8,5.82,0.117,23.6,Düşük
+487,Yeni Mahalle-5 Mah.,aziziye_erzurum,4737,4,8.0,0.078,17.5,Düşük
+488,Kahramanlar-5 Mah.,aziziye_erzurum,2830,9,4.73,0.323,28.0,Orta
+489,Ömertepe-5 Mah.,aziziye_erzurum,3409,14,5.27,0.157,15.3,Orta
+490,Çiğdemli-5 Mah.,aziziye_erzurum,4961,3,3.86,0.322,15.7,Düşük
+491,Alaca-5 Mah.,aziziye_erzurum,4200,10,7.35,0.297,33.5,Düşük
+492,Beypınarı-5 Mah.,aziziye_erzurum,3642,16,6.07,0.106,17.0,Yüksek
+493,Eğerti-5 Mah.,aziziye_erzurum,917,11,5.4,0.18,23.5,Orta
+494,Gelinkaya-5 Mah.,aziziye_erzurum,2307,8,10.0,0.14,11.8,Düşük
+495,Kümbet-5 Mah.,aziziye_erzurum,3189,9,5.99,0.114,14.8,Düşük
+496,Söğütlü-5 Mah.,aziziye_erzurum,5179,8,4.0,0.45,5.0,Yüksek
+497,Tepeköy-5 Mah.,aziziye_erzurum,4603,11,3.55,0.202,43.2,Kritik
+498,Yarımca-5 Mah.,aziziye_erzurum,2869,5,5.11,0.347,35.5,Orta
+499,Yoncalık-5 Mah.,aziziye_erzurum,2527,8,7.86,0.399,14.6,Düşük
+500,Başkent-5 Mah.,aziziye_erzurum,2999,5,6.81,0.147,17.6,Düşük
+501,Saltuklu-6 Mah.,aziziye_erzurum,2223,8,4.82,0.106,24.2,Düşük
+502,Selçuklu-6 Mah.,aziziye_erzurum,2709,6,9.28,0.292,13.5,Düşük
+503,Gezköy-6 Mah.,aziziye_erzurum,1255,10,5.48,0.206,26.2,Orta
+504,Ilıca-6 Mah.,aziziye_erzurum,2003,1,3.21,0.224,23.2,Düşük
+505,Dadaşkent-6 Mah.,aziziye_erzurum,4731,10,7.65,0.271,26.1,Orta
+506,Eski Mahalle-6 Mah.,aziziye_erzurum,2460,2,6.95,0.45,30.6,Düşük
+507,Yeni Mahalle-6 Mah.,aziziye_erzurum,3119,9,5.21,0.066,29.3,Düşük
+508,Kahramanlar-6 Mah.,aziziye_erzurum,4788,10,9.45,0.13,34.2,Düşük
+509,Ömertepe-6 Mah.,aziziye_erzurum,3395,9,6.9,0.314,27.8,Düşük
+510,Çiğdemli-6 Mah.,aziziye_erzurum,5246,12,5.8,0.114,30.1,Orta
+511,Alaca-6 Mah.,aziziye_erzurum,2309,18,5.1,0.232,57.0,Kritik
+512,Beypınarı-6 Mah.,aziziye_erzurum,854,5,6.93,0.35,36.2,Orta
+513,Eğerti-6 Mah.,aziziye_erzurum,3946,16,7.35,0.166,38.7,Yüksek
+514,Gelinkaya-6 Mah.,aziziye_erzurum,2073,2,6.9,0.086,21.8,Düşük
+515,Kümbet-6 Mah.,aziziye_erzurum,3310,9,6.56,0.166,28.1,Düşük
+516,Söğütlü-6 Mah.,aziziye_erzurum,4058,5,6.06,0.245,29.0,Düşük
+517,Tepeköy-6 Mah.,aziziye_erzurum,2529,22,3.99,0.092,31.8,Yüksek
+518,Yarımca-6 Mah.,aziziye_erzurum,2790,6,7.52,0.45,5.0,Düşük
+519,Yoncalık-6 Mah.,aziziye_erzurum,4168,8,6.52,0.351,35.3,Orta
+520,Başkent-6 Mah.,aziziye_erzurum,6500,2,5.98,0.171,34.4,Düşük
+521,Saltuklu-7 Mah.,aziziye_erzurum,3519,9,4.75,0.45,41.8,Yüksek
+522,Selçuklu-7 Mah.,aziziye_erzurum,800,10,1.9,0.296,32.5,Yüksek
+523,Gezköy-7 Mah.,aziziye_erzurum,800,2,5.7,0.221,12.7,Düşük
+524,Ilıca-7 Mah.,aziziye_erzurum,3027,9,10.0,0.198,25.7,Düşük
+525,Dadaşkent-7 Mah.,aziziye_erzurum,3147,8,7.35,0.127,25.5,Düşük
+526,Eski Mahalle-7 Mah.,aziziye_erzurum,2431,6,3.28,0.117,12.1,Düşük
+527,Yeni Mahalle-7 Mah.,aziziye_erzurum,4933,8,8.59,0.076,13.9,Düşük
+528,Kahramanlar-7 Mah.,aziziye_erzurum,1278,12,5.28,0.213,10.9,Orta
+529,Ömertepe-7 Mah.,aziziye_erzurum,4129,13,5.05,0.249,19.0,Yüksek
+530,Çiğdemli-7 Mah.,aziziye_erzurum,3003,1,8.22,0.45,26.7,Düşük
+531,Alaca-7 Mah.,aziziye_erzurum,3046,4,2.72,0.183,42.7,Orta
+532,Beypınarı-7 Mah.,aziziye_erzurum,5396,11,8.32,0.45,20.4,Yüksek
+533,Eğerti-7 Mah.,aziziye_erzurum,4948,17,8.77,0.159,16.1,Yüksek
+534,Gelinkaya-7 Mah.,aziziye_erzurum,5220,10,6.41,0.45,38.4,Yüksek
+535,Kümbet-7 Mah.,aziziye_erzurum,5157,16,5.17,0.196,28.8,Kritik
+536,Söğütlü-7 Mah.,aziziye_erzurum,2959,13,10.0,0.403,45.8,Kritik
+537,Tepeköy-7 Mah.,aziziye_erzurum,3374,6,4.73,0.146,24.7,Düşük
+538,Yarımca-7 Mah.,aziziye_erzurum,5281,20,7.32,0.21,25.8,Yüksek
+539,Yoncalık-7 Mah.,aziziye_erzurum,2948,21,3.23,0.122,31.7,Yüksek
+540,Başkent-7 Mah.,aziziye_erzurum,2296,6,2.36,0.101,31.9,Orta
+541,Saltuklu-8 Mah.,aziziye_erzurum,4261,1,1.81,0.271,5.0,Orta
+542,Selçuklu-8 Mah.,aziziye_erzurum,2406,10,6.3,0.235,18.7,Düşük
+543,Gezköy-8 Mah.,aziziye_erzurum,3202,22,4.16,0.159,26.3,Yüksek
+544,Ilıca-8 Mah.,aziziye_erzurum,5191,8,4.7,0.231,21.3,Orta
+545,Dadaşkent-8 Mah.,aziziye_erzurum,4124,7,6.42,0.149,19.9,Düşük
+546,Eski Mahalle-8 Mah.,aziziye_erzurum,3624,20,2.82,0.219,5.0,Kritik
+547,Yeni Mahalle-8 Mah.,aziziye_erzurum,1238,7,2.23,0.325,11.3,Yüksek
+548,Kahramanlar-8 Mah.,aziziye_erzurum,4843,7,2.07,0.331,25.2,Kritik
+549,Ömertepe-8 Mah.,aziziye_erzurum,800,10,9.31,0.341,31.1,Düşük
+550,Çiğdemli-8 Mah.,aziziye_erzurum,6393,7,2.91,0.275,34.8,Kritik
+551,Alaca-8 Mah.,aziziye_erzurum,2718,7,7.43,0.412,38.3,Orta
+552,Beypınarı-8 Mah.,aziziye_erzurum,3525,11,6.81,0.422,9.9,Orta
+553,Eğerti-8 Mah.,aziziye_erzurum,3720,8,10.0,0.237,5.0,Düşük
+554,Gelinkaya-8 Mah.,aziziye_erzurum,1744,2,7.64,0.438,19.6,Düşük
+555,Kümbet-8 Mah.,aziziye_erzurum,4774,14,8.3,0.292,46.7,Yüksek
+556,Söğütlü-8 Mah.,aziziye_erzurum,2919,22,4.34,0.207,29.7,Yüksek
+557,Tepeköy-8 Mah.,aziziye_erzurum,1664,5,10.0,0.385,5.1,Düşük
+558,Yarımca-8 Mah.,aziziye_erzurum,5164,6,6.39,0.296,10.2,Düşük
+559,Yoncalık-8 Mah.,aziziye_erzurum,5399,21,10.0,0.272,15.2,Yüksek
+560,Başkent-8 Mah.,aziziye_erzurum,2369,4,5.53,0.45,10.6,Düşük
+561,Saltuklu-9 Mah.,aziziye_erzurum,2376,8,9.71,0.45,51.1,Yüksek
+562,Selçuklu-9 Mah.,aziziye_erzurum,2845,3,6.56,0.368,24.5,Düşük
+563,Gezköy-9 Mah.,aziziye_erzurum,2747,14,6.53,0.269,35.1,Yüksek
+564,Ilıca-9 Mah.,aziziye_erzurum,4071,6,5.68,0.41,43.4,Yüksek
+565,Dadaşkent-9 Mah.,aziziye_erzurum,3019,7,9.24,0.196,22.4,Düşük
+566,Eski Mahalle-9 Mah.,aziziye_erzurum,4741,9,5.34,0.194,43.3,Yüksek
+567,Yeni Mahalle-9 Mah.,aziziye_erzurum,4400,8,5.93,0.361,35.2,Yüksek
+568,Kahramanlar-9 Mah.,aziziye_erzurum,3073,6,2.97,0.099,17.7,Orta
+569,Ömertepe-9 Mah.,aziziye_erzurum,5120,4,10.0,0.229,16.6,Düşük
+570,Çiğdemli-9 Mah.,aziziye_erzurum,1617,8,3.74,0.203,24.7,Düşük
+571,Alaca-9 Mah.,aziziye_erzurum,4940,7,6.86,0.45,45.4,Yüksek
+572,Beypınarı-9 Mah.,aziziye_erzurum,4116,22,3.34,0.205,25.0,Yüksek
+573,Eğerti-9 Mah.,aziziye_erzurum,5454,8,3.37,0.069,16.7,Orta
+574,Gelinkaya-9 Mah.,aziziye_erzurum,2954,3,10.0,0.054,31.4,Düşük
+575,Kümbet-9 Mah.,aziziye_erzurum,3729,11,10.0,0.306,6.2,Düşük
+576,Söğütlü-9 Mah.,aziziye_erzurum,2570,9,5.72,0.185,26.1,Düşük
+577,Tepeköy-9 Mah.,aziziye_erzurum,951,1,2.87,0.414,32.1,Yüksek
+578,Yarımca-9 Mah.,aziziye_erzurum,5023,10,7.48,0.307,16.5,Orta
+579,Yoncalık-9 Mah.,aziziye_erzurum,4470,12,4.07,0.284,19.5,Yüksek
+580,Başkent-9 Mah.,aziziye_erzurum,1933,20,10.0,0.237,5.0,Orta
+581,Saltuklu-10 Mah.,aziziye_erzurum,3216,6,7.67,0.07,5.0,Düşük
+582,Selçuklu-10 Mah.,aziziye_erzurum,3198,2,5.98,0.375,10.6,Düşük
+583,Gezköy-10 Mah.,aziziye_erzurum,1911,8,5.58,0.364,15.6,Orta
+584,Ilıca-10 Mah.,aziziye_erzurum,1846,6,3.67,0.272,23.5,Orta
+585,Dadaşkent-10 Mah.,aziziye_erzurum,3597,7,8.22,0.095,26.6,Düşük
+586,Eski Mahalle-10 Mah.,aziziye_erzurum,3793,9,8.51,0.293,40.1,Orta
+587,Yeni Mahalle-10 Mah.,aziziye_erzurum,5796,20,4.96,0.391,28.3,Kritik
+588,Kahramanlar-10 Mah.,aziziye_erzurum,3487,9,8.08,0.421,25.0,Düşük
+589,Ömertepe-10 Mah.,aziziye_erzurum,3511,22,7.64,0.355,12.7,Yüksek
+590,Çiğdemli-10 Mah.,aziziye_erzurum,2510,6,4.48,0.174,23.1,Düşük
+591,Alaca-10 Mah.,aziziye_erzurum,2184,14,3.48,0.411,35.3,Kritik
+592,Beypınarı-10 Mah.,aziziye_erzurum,5114,18,7.74,0.306,15.6,Yüksek
+593,Eğerti-10 Mah.,aziziye_erzurum,2303,10,1.57,0.136,26.8,Orta
+594,Gelinkaya-10 Mah.,aziziye_erzurum,4854,11,8.53,0.265,20.2,Orta
+595,Kümbet-10 Mah.,aziziye_erzurum,5578,2,3.31,0.142,32.4,Düşük
+596,Söğütlü-10 Mah.,aziziye_erzurum,2671,7,9.88,0.264,15.5,Düşük
+597,Tepeköy-10 Mah.,aziziye_erzurum,2957,5,5.98,0.093,31.7,Düşük
+598,Yarımca-10 Mah.,aziziye_erzurum,2761,3,8.88,0.45,31.6,Düşük
+599,Yoncalık-10 Mah.,aziziye_erzurum,4009,1,6.37,0.322,27.7,Düşük
+600,Başkent-10 Mah.,aziziye_erzurum,3855,21,8.79,0.192,10.9,Orta

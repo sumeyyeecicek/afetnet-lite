@@ -1,0 +1,12 @@
+osmnx
+networkx
+matplotlib
+pandas
+numpy
+scikit-learn
+joblib
+customtkinter
+contextily
+Pillow
+qrcode
+pytest

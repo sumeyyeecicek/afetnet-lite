@@ -1,0 +1,24 @@
+# Python & sanal ortam
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# PyInstaller derleme çıktıları (GitHub'a .exe yüklenmez, Releases bölümüne eklenir)
+build/
+dist/
+*.log
+
+# OSMnx geçici indirme önbelleği
+cache/
+
+# Çalışma anında üretilen geçici çıktılar ve yerel kısayollar
+data/exports/
+data/cache/
+AFETNET-Lite.vbs
+
+# İşletim sistemi & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

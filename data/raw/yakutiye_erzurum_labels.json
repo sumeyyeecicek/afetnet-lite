@@ -1,0 +1,86 @@
+[
+  {
+    "name": "Numune Hastanesi",
+    "lon": 41.26693,
+    "lat": 39.909042,
+    "kind": "hastane"
+  },
+  {
+    "name": "Kazım Karabekir Paşa",
+    "lon": 41.281446,
+    "lat": 39.915985,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Şükrüpaşa",
+    "lon": 41.275377,
+    "lat": 39.930603,
+    "kind": "mahalle"
+  },
+  {
+    "name": "Yakutiye Belediyesi",
+    "lon": 41.273534,
+    "lat": 39.905732,
+    "kind": "nokta"
+  },
+  {
+    "name": "50. Yıl Caddesi",
+    "lon": 41.271162,
+    "lat": 39.91396,
+    "kind": "cadde"
+  },
+  {
+    "name": "Kombina Caddesi",
+    "lon": 41.263903,
+    "lat": 39.915224,
+    "kind": "cadde"
+  },
+  {
+    "name": "Karskapı Caddesi",
+    "lon": 41.283631,
+    "lat": 39.906296,
+    "kind": "cadde"
+  },
+  {
+    "name": "Gazi Ahmet Muhtar Paşa Caddesi",
+    "lon": 41.284458,
+    "lat": 39.922218,
+    "kind": "cadde"
+  },
+  {
+    "name": "Ömer Nasuhi Bilmen Caddesi",
+    "lon": 41.263974,
+    "lat": 39.90533,
+    "kind": "cadde"
+  },
+  {
+    "name": "Ayazpaşa Caddesi",
+    "lon": 41.275921,
+    "lat": 39.910146,
+    "kind": "cadde"
+  },
+  {
+    "name": "Kongre Caddesi",
+    "lon": 41.27678,
+    "lat": 39.914137,
+    "kind": "cadde"
+  },
+  {
+    "name": "Mumcu Caddesi",
+    "lon": 41.270991,
+    "lat": 39.909551,
+    "kind": "cadde"
+  },
+  {
+    "name": "Yenikapı Caddesi",
+    "lon": 41.2792,
+    "lat": 39.905465,
+    "kind": "cadde"
+  },
+  {
+    "name": "Bosna Caddesi",
+    "lon": 41.268658,
+    "lat": 39.905628,
+    "kind": "cadde"
+  }
+]
